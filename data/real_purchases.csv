@@ -1,0 +1,501 @@
+phone_number,purchase_date,pam_ind,product_name,product_family,device_category,device_label,transactions,price_rwf
+111,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+222,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+333,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+444,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+555,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+666,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+777,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+888,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,1.0,Card,1,5
+999,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+1110,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+1221,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,2.0,Modem,1,5
+1332,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+1443,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+1554,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+1665,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+1776,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+1887,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+1998,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+2109,2026-03-01,31043,Voice International_2000Frw_7days_20Mins_0MBs_0SMS,Voice,5.0,Smartphone,1,2000
+2220,2026-03-03,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,5.0,Smartphone,1,500
+2331,2026-03-03,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,7.0,Basic,1,500
+2442,2026-03-01,31038,Voice International_500Frw_1day_10Mins_0MBs_0SMS,Voice,5.0,Smartphone,1,500
+2553,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+2664,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+2775,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+2886,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+2997,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+3108,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+3219,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+3330,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+3441,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+3552,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+3663,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+3774,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+3885,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+3996,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+4107,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+4218,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+4329,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+4440,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+4551,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+4662,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+4773,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+4884,2026-03-10,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+4995,2026-03-10,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+5106,2026-03-10,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+5217,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+5328,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+5439,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+5550,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+5661,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+5772,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+5883,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+5994,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+6105,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+6216,2026-03-01,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,4.0,FeaturePhone,1,50
+6327,2026-03-01,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,7.0,Basic,1,50
+6438,2026-03-10,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+6549,2026-03-10,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+6660,2026-03-10,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+6771,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+6882,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+6993,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+7104,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+7215,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+7326,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+7437,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,,,1,500
+7548,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+7659,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+7770,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+7881,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+7992,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+8103,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+8214,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+8325,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+8436,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+8547,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+8658,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+8769,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+8880,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+8991,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+9102,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+9213,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+9324,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+9435,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+9546,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+9657,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+9768,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+9879,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+9990,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+10101,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,,,1,200
+10212,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+10323,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+10434,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+10545,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+10656,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+10767,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+10878,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+10989,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+11100,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+11211,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,,,1,200
+11322,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+11433,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+11544,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+11655,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+11766,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+11877,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+11988,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+12099,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+12210,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+12321,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+12432,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+12543,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+12654,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+12765,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+12876,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+12987,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+13098,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+13209,2026-03-01,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,7.0,Basic,1,50
+13320,2026-03-01,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,4.0,FeaturePhone,1,50
+13431,2026-03-02,31035,Data MyDeal_1500Frw_7Days_800Mins_8192MBs_0SMS,Data,7.0,Basic,1,1500
+13542,2026-03-02,31035,Data MyDeal_1500Frw_7Days_800Mins_8192MBs_0SMS,Data,5.0,Smartphone,1,1500
+13653,2026-03-02,31035,Data MyDeal_1500Frw_7Days_800Mins_8192MBs_0SMS,Data,4.0,FeaturePhone,1,1500
+13764,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+13875,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+13986,2026-03-01,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,5.0,Smartphone,1,500
+14097,2026-03-06,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+14208,2026-03-06,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+14319,2026-03-06,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+14430,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+14541,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+14652,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+14763,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+14874,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+14985,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+15096,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+15207,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+15318,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+15429,2026-03-05,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,4.0,FeaturePhone,1,70
+15540,2026-03-05,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,5.0,Smartphone,1,70
+15651,2026-03-05,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,,,1,70
+15762,2026-03-09,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+15873,2026-03-09,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+15984,2026-03-09,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+16095,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+16206,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+16317,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+16428,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+16539,2026-03-12,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+16650,2026-03-12,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+16761,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+16872,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+16983,2026-03-12,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+17094,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+17205,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+17316,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+17427,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+17538,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+17649,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+17760,2026-03-03,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,5.0,Smartphone,1,500
+17871,2026-03-03,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,4.0,FeaturePhone,1,500
+17982,2026-03-03,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,7.0,Basic,1,500
+18093,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+18204,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+18315,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+18426,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+18537,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+18648,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+18759,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+18870,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+18981,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+19092,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,2.0,Modem,1,5
+19203,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+19314,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+19425,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+19536,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+19647,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+19758,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+19869,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,,,1,10
+19980,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+20091,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+20202,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+20313,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+20424,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+20535,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+20646,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+20757,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+20868,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+20979,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+21090,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+21201,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+21312,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+21423,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+21534,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+21645,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+21756,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+21867,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+21978,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+22089,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+22200,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+22311,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+22422,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+22533,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+22644,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+22755,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+22866,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+22977,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+23088,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+23199,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+23310,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+23421,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+23532,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+23643,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+23754,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+23865,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+23976,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+24087,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+24198,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+24309,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+24420,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+24531,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+24642,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+24753,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+24864,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+24975,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+25086,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+25197,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+25308,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+25419,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+25530,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+25641,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+25752,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+25863,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+25974,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+26085,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+26196,2026-03-03,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,,,1,500
+26307,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+26418,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+26529,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,,,1,10
+26640,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+26751,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+26862,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+26973,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+27084,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+27195,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+27306,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+27417,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+27528,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+27639,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+27750,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+27861,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+27972,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+28083,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+28194,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+28305,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+28416,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+28527,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+28638,2026-03-09,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+28749,2026-03-09,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+28860,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+28971,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+29082,2026-03-01,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,4.0,FeaturePhone,1,500
+29193,2026-03-02,31035,Data MyDeal_1500Frw_7Days_800Mins_8192MBs_0SMS,Data,,,1,1500
+29304,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,,,1,10
+29415,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+29526,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+29637,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+29748,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+29859,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+29970,2026-03-01,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+30081,2026-03-01,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,5.0,Smartphone,1,500
+30192,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,1.0,Card,1,200
+30303,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+30414,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+30525,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+30636,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+30747,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+30858,2026-03-05,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,7.0,Basic,1,70
+30969,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+31080,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+31191,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+31302,2026-03-12,2335,VasContent_Utopia_35Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,35
+31413,2026-03-12,2335,VasContent_Utopia_35Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,35
+31524,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+31635,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+31746,2026-03-09,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+31857,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+31968,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+32079,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+32190,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+32301,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+32412,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+32523,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+32634,2026-03-14,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+32745,2026-03-10,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,5.0,Smartphone,1,500
+32856,2026-03-10,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,4.0,FeaturePhone,1,500
+32967,2026-03-10,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,7.0,Basic,1,500
+33078,2026-03-10,50033,Voice Irekure_500Frw_1Days_700Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+33189,2026-03-10,50033,Voice Irekure_500Frw_1Days_700Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+33300,2026-03-10,50033,Voice Irekure_500Frw_1Days_700Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+33411,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+33522,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+33633,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+33744,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+33855,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+33966,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+34077,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+34188,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+34299,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+34410,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+34521,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+34632,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+34743,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+34854,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+34965,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+35076,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+35187,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+35298,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+35409,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+35520,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+35631,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+35742,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+35853,2026-03-06,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+35964,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+36075,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+36186,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+36297,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+36408,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+36519,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+36630,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+36741,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+36852,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+36963,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+37074,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+37185,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+37296,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+37407,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+37518,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+37629,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+37740,2026-03-01,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,7.0,Basic,1,500
+37851,2026-03-01,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,5.0,Smartphone,1,500
+37962,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+38073,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+38184,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+38295,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+38406,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+38517,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+38628,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+38739,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+38850,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+38961,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+39072,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+39183,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+39294,2026-03-08,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+39405,2026-03-12,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+39516,2026-03-12,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+39627,2026-03-12,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+39738,2026-03-12,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+39849,2026-03-05,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,7.0,Basic,1,70
+39960,2026-03-05,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,4.0,FeaturePhone,1,70
+40071,2026-03-05,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,5.0,Smartphone,1,70
+40182,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+40293,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+40404,2026-03-15,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+40515,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+40626,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+40737,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+40848,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+40959,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+41070,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+41181,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+41292,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+41403,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+41514,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+41625,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+41736,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+41847,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+41958,2026-03-01,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,5.0,Smartphone,1,50
+42069,2026-03-01,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,7.0,Basic,1,50
+42180,2026-03-01,4045,RMS Super Auds Levelup Enterprises_50Frw_1Day_0Mins_0MBs_0SMS,RMS/Other,4.0,FeaturePhone,1,50
+42291,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+42402,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+42513,2026-03-15,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+42624,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+42735,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+42846,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+42957,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+43068,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+43179,2026-03-01,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+43290,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+43401,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+43512,2026-03-01,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+43623,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+43734,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+43845,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+43956,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+44067,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+44178,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+44289,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+44400,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+44511,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+44622,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+44733,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+44844,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+44955,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+45066,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+45177,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+45288,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+45399,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+45510,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+45621,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+45732,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+45843,2026-03-11,32021,Data Irekure Unlimited_1000Frw_7Days_120Mins_1073741824MBs_0SMS,Data,5.0,Smartphone,1,1000
+45954,2026-03-11,32021,Data Irekure Unlimited_1000Frw_7Days_120Mins_1073741824MBs_0SMS,Data,7.0,Basic,1,1000
+46065,2026-03-11,32021,Data Irekure Unlimited_1000Frw_7Days_120Mins_1073741824MBs_0SMS,Data,4.0,FeaturePhone,1,1000
+46176,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+46287,2026-03-11,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+46398,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+46509,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+46620,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+46731,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+46842,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+46953,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+47064,2026-03-01,5691,Voice Irekure_3000Frw_30Days_2500Mins_10MBs_100SMSs,Voice,5.0,Smartphone,1,3000
+47175,2026-03-01,5691,Voice Irekure_3000Frw_30Days_2500Mins_10MBs_100SMSs,Voice,7.0,Basic,1,3000
+47286,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+47397,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+47508,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+47619,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+47730,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+47841,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+47952,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+48063,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+48174,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+48285,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+48396,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+48507,2026-03-01,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+48618,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+48729,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+48840,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+48951,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+49062,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+49173,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+49284,2026-03-02,32023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+49395,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+49506,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+49617,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+49728,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,,,1,5
+49839,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+49950,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+50061,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+50172,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+50283,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+50394,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+50505,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+50616,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+50727,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,1.0,Card,1,5
+50838,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+50949,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+51060,2026-03-04,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+51171,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+51282,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+51393,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+51504,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+51615,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+51726,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+51837,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+51948,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+52059,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,5
+52170,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,5
+52281,2026-03-02,4257,VasContent_CRBT_6D_5Frw_1Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,5
+52392,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+52503,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+52614,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+52725,2026-03-03,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,5.0,Smartphone,1,500
+52836,2026-03-03,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,4.0,FeaturePhone,1,500
+52947,2026-03-03,50046,Data Irekure_500Frw_1Days_0Mins_1536MBs_0SMSs,Data,7.0,Basic,1,500
+53058,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,4.0,FeaturePhone,1,10
+53169,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,7.0,Basic,1,10
+53280,2026-03-03,4256,VasContent_CRBT_6D_10Frw_7Days_Mins_MBs_SMSs,VAS/Content,5.0,Smartphone,1,10
+53391,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+53502,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+53613,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+53724,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+53835,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+53946,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+54057,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+54168,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,4.0,FeaturePhone,1,200
+54279,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,5.0,Smartphone,1,200
+54390,2026-03-12,31023,Voice New Open Packs_200Frw_1Day_250Mins_0MBs_20SMS,Voice,7.0,Basic,1,200
+54501,2026-03-12,3370,RMS_Gaming_Utopia_40Frw_1Days_Mins_MBs_SMSs,RMS/Other,5.0,Smartphone,1,40
+54612,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+54723,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,4.0,FeaturePhone,1,500
+54834,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,5.0,Smartphone,1,500
+54945,2026-03-01,50035,Voice Irekure_500Frw_7Days_500Mins_10MBs_50SMSs,Voice,7.0,Basic,1,500
+55056,2026-03-01,32021,Data Irekure Unlimited_1000Frw_7Days_120Mins_1073741824MBs_0SMS,Data,5.0,Smartphone,1,1000
+55167,2026-03-01,32021,Data Irekure Unlimited_1000Frw_7Days_120Mins_1073741824MBs_0SMS,Data,4.0,FeaturePhone,1,1000
+55278,2026-03-01,32021,Data Irekure Unlimited_1000Frw_7Days_120Mins_1073741824MBs_0SMS,Data,7.0,Basic,1,1000
+55389,2026-03-01,32021,Data Irekure Unlimited_1000Frw_7Days_120Mins_1073741824MBs_0SMS,Data,,,1,1000
+55500,2026-03-02,50151,Data Irekure_2000Frw_7Days_0Mins_3072MBs_0SMSs,Data,5.0,Smartphone,1,2000

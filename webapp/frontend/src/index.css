@@ -1,0 +1,38 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --mtn-yellow: #FFCB05;
+  --mtn-yellow-light: #FFF3B0;
+  --mtn-yellow-dark: #E6B800;
+  --black: #1A1A1A;
+  --dark-grey: #333333;
+  --mid-grey: #6B7280;
+  --light-grey: #E5E7EB;
+  --bg: #F7F7F7;
+  --white: #FFFFFF;
+  --teal: #0D9488;
+  --blue: #2563EB;
+  --orange: #F97316;
+  --red: #EF4444;
+  --green: #16A34A;
+  --card-shadow: 0 1px 4px rgba(0,0,0,0.08), 0 2px 12px rgba(0,0,0,0.06);
+  --radius: 10px;
+  --radius-sm: 6px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--black);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--light-grey); }
+::-webkit-scrollbar-thumb { background: var(--mid-grey); border-radius: 3px; }
